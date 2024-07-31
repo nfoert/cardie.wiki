@@ -92,3 +92,73 @@ To use the UI elements, import the two stylesheets like this:
 ```html
 <p class="ui_text_description">Description Text</p>
 ```
+
+## Image
+### `ui_image_generic`
+![image](https://github.com/user-attachments/assets/ea3e598f-c021-4e71-b432-acaab5161d08)
+
+```html
+<img class="ui_image_generic" style="width: 500px;" src="https://raw.githubusercontent.com/nfoert/cardie/development/repo/images/cardie.png">
+```
+
+## Status Boxes
+### `ui_status_info`
+![image](https://github.com/user-attachments/assets/c918af3b-ea0f-4d7c-aa4f-8ea01975f0ff)
+
+```html
+<div class="ui_status_info">
+    <i class="ph-bold ph-info ui_status_icon"></i>
+    <p class="ui_status_text">Information status box</p>
+</div>
+```
+
+### `ui_status_warning`
+![image](https://github.com/user-attachments/assets/dfab1e23-f73d-43b8-8798-85c33655d1a8)
+
+```html
+<div class="ui_status_warning">
+    <i class="ph-bold ph-warning ui_status_icon"></i>
+    <p class="ui_status_text">Warning status box</p>
+</div>
+```
+
+### `ui_status_critical`
+![image](https://github.com/user-attachments/assets/d1330d5c-0cc7-461c-9015-d135269cb8c8)
+
+```html
+<div class="ui_status_critical">
+    <i class="ph-bold ph-warning-octagon ui_status_icon"></i>
+    <p class="ui_status_text">Critical status box</p>
+</div>
+```
+
+## Text Areas
+### `ui_input_generic`
+![image](https://github.com/user-attachments/assets/01c7bab5-363c-4e37-8f00-9606c68cb66c)
+
+```html
+<input type="text" class="ui_input_generic"></input>
+```
+
+## Spacers
+### `ui_spacer`
+![image](https://github.com/user-attachments/assets/ca470e34-b528-42aa-80f6-79c267079eb8)
+
+```html
+<div class="ui_spacer"></div>
+```
+
+## Separators
+### `ui_separator_vertical`
+![image](https://github.com/user-attachments/assets/5e9d29bc-07bf-4f12-b53f-50d2ab378374)
+
+```html
+<div class="ui_separator_vertical"></div>
+```
+
+### `ui_separator_horizontal`
+![image](https://github.com/user-attachments/assets/d2d10355-38ac-47dc-aba2-5bc96207d356)
+
+```html
+<div class="ui_separator_horizontal"></div>
+```
