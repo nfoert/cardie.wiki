@@ -44,3 +44,62 @@ This function renders a card at the selector `card_selector` with the provided `
 ```js
 card_render_from_json(card_selector, json)
 ```
+
+# Background Blur
+This system is used to show a background blur when a dialog or something similar is opened.
+
+## Controlling the background blur
+First, import the required JavaScript file to your html page
+```html
+<script src="{% static '/main/scripts/global/background_blur.js' %}"></script>
+```
+Then you can run the below functions on your page.
+
+### `show_background_blur`
+Shows the background blur with a nice animation
+
+```js
+show_background_blur()
+```
+
+### `hide_background_blur`
+Hides the background blur with a nice animation
+
+```js
+hide_background_blur()
+```
+
+# Favicon
+This is a system used to change the favicon between the light and dark icons depending on the color theme of the browser/system.
+
+## Importing the favicon system
+To use this system on your page, you should first define the fallback favicon in your `<head>` element.
+
+```html
+<head>
+    <link rel="shortcut icon" type="image/png" href="{% static '/main/images/favicon_light.ico' %}"/>
+</head>
+```
+
+Then, you can add the JavaScript file to the page
+```html
+<script src="{% static '/main/scripts/global/favicon.js' %}"></script>
+```
+
+# Notifications
+![image](https://github.com/user-attachments/assets/a0b098c6-1cff-4983-98f2-859227b3ff9a)
+
+This system allows your code to send notifications to the user in case of an error or to show that a task has completed successfully.
+
+## Usage
+First, import the required JavaScript file:
+```html
+<script src="{% static '/main/scripts/global/notifications.js' %}"></script>
+```
+Now, you can run the function to create the notification.
+
+### `create_notification`
+This function takes a `header`, which is the header text of the notification, `body` which is the smaller body text for the notification, and `icon` which is the code for a [Phosphor Icon](https://phosphoricons.com) to be displayed on the notification.
+```js
+create_notification(header, body, icon)
+```
