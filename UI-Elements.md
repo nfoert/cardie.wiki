@@ -42,3 +42,53 @@ To use the UI elements, import the two stylesheets like this:
 ```html
 <button class="ui_button_small">Small Button</button>
 ```
+
+## Text
+### `ui_text_header`
+![image](https://github.com/user-attachments/assets/0886d673-f11b-4317-95da-5aa0c7e37b1d)
+
+```html
+<p class="ui_text_header">Header Text</p>
+```
+
+#### `ui_text_header_left`
+![image](https://github.com/user-attachments/assets/db7564d5-ddc7-4523-a600-b052dcd087b3)
+
+```html
+<p class="ui_text_header_left">Header Text Left</p>
+```
+
+### `ui_text_subheader`
+![image](https://github.com/user-attachments/assets/37a111c1-37ce-435f-9c81-3bdffd48b10c)
+
+```html
+<p class="ui_text_subheader">Subheader Text</p>
+```
+
+#### `ui_text_subheader_left`
+![image](https://github.com/user-attachments/assets/5da6a746-226d-4aba-8b3e-dccbe430dc62)
+
+```html
+<p class="ui_text_subheader_left">Subheader Text Left</p>
+```
+
+### `ui_text_smallersubheader`
+![image](https://github.com/user-attachments/assets/2a0f462d-be56-4ab7-a21a-33f452bb3de8)
+
+```html
+<p class="ui_text_smallersubheader">Smaller Subheader Text</p>
+```
+
+### `ui_text_body`
+![image](https://github.com/user-attachments/assets/7c5f4077-a1c5-4b03-a707-f3207fb95194)
+
+```html
+<p class="ui_text_body">Body Text</p>
+```
+
+### `ui_text_description`
+![image](https://github.com/user-attachments/assets/403561f6-a0c9-45b8-9ff0-a439cf05c970)
+
+```html
+<p class="ui_text_description">Description Text</p>
+```
