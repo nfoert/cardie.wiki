@@ -1,5 +1,7 @@
 This page describes how to use all of the UI elements defined in `ui.css`.
 
+You can see all of the UI elements and how they work on different screen sizes at `http://<local Cardie server>/ui`.
+
 # Usage
 To use the UI elements, import the two stylesheets like this:
 ```html
