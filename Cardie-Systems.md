@@ -103,3 +103,13 @@ This function takes a `header`, which is the header text of the notification, `b
 ```js
 create_notification(header, body, icon)
 ```
+
+# Logging
+The logging system is an easy way to log information to the client-side console. The default `LOG_LEVEL` is set in `logging.js`.
+Allowed log levels are `DEBUG`, `INFO`, `WARNING`, and `CRITICAL`.
+
+### `log`
+This function takes a `level` which is the log level for this specific message, and `text` which is the text to be shown on the log message.
+```js
+log(level, text)
+```
