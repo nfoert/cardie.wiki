@@ -113,3 +113,35 @@ This function takes a `level` which is the log level for this specific message, 
 ```js
 log(level, text)
 ```
+
+# Dialog
+The dialog system is a way to create dialog boxes in Cardie. It's basically just the [HTML dialog element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog) with some custom styling and animations.
+
+## Creating a Dialog
+You can create a dialog box like so:
+```html
+<dialog id="dialog_id" class="ui_dialog_generic">
+    <div class="ui_dialog_generic_top">
+        <p class="ui_text_subheader_left ui_dialog_generic_top_text">Dialog Title</p> <!-- Title of the Dialog -->
+        <button class="ui_button_icon ui_dialog_generic_top_close"><i class="ph-bold ph-x-circle"></i></button> <!-- Close button for the dialog -->
+    </div>
+
+     <!-- The other intractable elements of the dialog go here-->
+</dialog>
+```
+
+## Controlling the Dialog
+To control the dialog you need to register two event listeners, one to open the dialog, and one to close it. We use `.showModal()` here because it places the dialog on top of any other contents of the page and makes the rest of the page not intractable. You can also use `.show()` instead.
+```js
+document.querySelector("#button_to_open_dialog").addEventListener("click", (event) => {
+    document.querySelector("#dialog_id").showModal();
+});
+```
+Here's the event listener to close the dialog.
+```js
+document.querySelector("#dialog_id > .ui_dialog_generic_top > .ui_dialog_generic_top_close").addEventListener("click", (event) => {
+    document.querySelector("#dialog_id").close();
+});
+```
+
+And now you have a fully functional dialog box! You can add more UI elements to make your dialog perform the function you need it to do.
